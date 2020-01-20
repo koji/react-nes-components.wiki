@@ -13,5 +13,5 @@ import * as mySelfie from './asset/me.png';
 <NesAvatar iconSize={"medium"}, isRounded={true} imgSrc={mySelfie} />
 ``` 
 
-`screenshot will be added`
+![NesAvatar](https://github.com/koji/nes-components/blob/develop/screenshot_for_wiki/Avatar.png)
 
