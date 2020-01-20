@@ -6,6 +6,7 @@ https://github.com/koji/nes-components/issues/44
 ### Storybook
 https://nes-components.netlify.com     
 
+### Wiki page for each component
 [Avatar](https://github.com/koji/nes-components/wiki/Avatar)  
 Button   
 Bbadge  
