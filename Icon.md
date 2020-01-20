@@ -8,9 +8,8 @@ iconSize	"large" | "medium" | "small"
 ```js
 import { NesIcon } from 'nes-components';
 
-<>
-  <NesIcon iconType="trophy" iconSize="medium" />
-</>
+<NesIcon iconType={"trophy"} iconSize={"medium"} />
+
 
 ```
 
@@ -20,6 +19,6 @@ iconType	"nes-logo" | "nes-jp-logo" | "snes-logo" | "snes-jp-logo" | "nes-octoca
 isAnimated boolean  
 ```js
 import { NesArt } from 'nes-components';
-<NesArt iconType="nes-logo" />
-<NesArt iconType="nes-octocat" isAnimated="true" />
+<NesArt iconType={"nes-logo"} />
+<NesArt iconType={"nes-octocat"} isAnimated={true} />
 ```
