@@ -11,5 +11,6 @@ import { NesAvatar } from 'nes-components';
 import * as mySelfie from './asset/me.png';
 
 <NesAvatar iconSize={"medium"}, isRounded={true} imgSrc={mySelfie} />
-
 ``` 
+
+`screenshot will be added`
