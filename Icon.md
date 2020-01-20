@@ -14,3 +14,12 @@ import { NesIcon } from 'nes-components';
 
 ```
 
+## NesArt
+This component has 2 properties, iconType and isAnimated. `isAnimated` is for `nes-octocat`.   
+iconType	"nes-logo" | "nes-jp-logo" | "snes-logo" | "snes-jp-logo" | "nes-octocat" | "nes-smartphone" | "nes-phone"     
+isAnimated boolean  
+```js
+import { NesArt } from 'nes-components';
+<NesArt iconType="nes-logo" />
+<NesArt iconType="nes-octocat" isAnimated="true" />
+```
