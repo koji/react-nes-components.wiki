@@ -11,4 +11,4 @@ https://nes-components.netlify.com
 Button   
 Badge  
 [Icon](https://github.com/koji/nes-components/wiki/Icon)         
-Tag       
+[Tag](https://github.com/koji/nes-components/wiki/Tag)      
