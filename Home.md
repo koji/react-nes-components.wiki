@@ -14,7 +14,7 @@ Button
 Cursor     
 [Icon](https://github.com/koji/nes-components/wiki/Icon)    
 [LinkButton](https://github.com/koji/nes-components/wiki/LinkButton)  
-List    
+[List](https://github.com/koji/nes-components/wiki/List)    
 Progress         
 Table           
 [Tag](https://github.com/koji/nes-components/wiki/Tag)      
