@@ -9,7 +9,7 @@ https://nes-components.netlify.com
 ### Wiki page for each component
 [Avatar](https://github.com/koji/nes-components/wiki/Avatar)  
 Badge  
-[https://github.com/koji/nes-components/blob/develop/screenshot_for_wiki/NesBalloon_isLeft.png](Balloon)     
+[Balloon](https://github.com/koji/nes-components/wiki/Balloon)   
 Button   
 Cursor     
 [Icon](https://github.com/koji/nes-components/wiki/Icon)    
