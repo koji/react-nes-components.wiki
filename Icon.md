@@ -24,6 +24,22 @@ import { NesArt } from 'nes-components';
 ![NesArt_logo](https://github.com/koji/nes-components/blob/develop/screenshot_for_wiki/NesArt_logo.png)
 
 ## NesReactionIcon
+This component has 3 properties, iconType, iconSize and iconReactionType.  
+`iconType`	"heart" | "star" | "like"      
+`iconSize`	"large" | "medium" | "small"     	
+`iconReactionType`	"empty" | "half" | "transparent"   
+```js
+import { NesReactionIcon } from 'nes-components';
+<NesReactionIcon iconType={'heart'} iconSize={'large'} />
+<NesReactionIcon
+  iconType={'heart'}
+  iconSize={'large'}
+  iconReactionType={'empty'}
+/>
+```    
+
+![NesReactionIcon_heart](https://github.com/koji/nes-components/blob/develop/screenshot_for_wiki/NesReactionIcon_heart.png)
+![NesReactionIcon_heart_empty](https://github.com/koji/nes-components/blob/develop/screenshot_for_wiki/NesReactionIcon_heart_empty.png)
 
 ## NesSNSIcon
 This component has 2 properties, iconType and iconSize.   
