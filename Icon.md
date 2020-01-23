@@ -21,6 +21,7 @@ import { NesArt } from 'nes-components';
 <NesArt iconType={"nes-octocat"} isAnimated={true} />
 ```
 
+![NesArt_logo](https://github.com/koji/nes-components/blob/develop/screenshot_for_wiki/NesArt_logo.png)
 
 ## NesReactionIcon
 
