@@ -13,7 +13,8 @@ Badge
 Button   
 Cursor     
 [Icon](https://github.com/koji/nes-components/wiki/Icon)    
-LinkButton     
+LinkButton  
+List        
 Table           
 [Tag](https://github.com/koji/nes-components/wiki/Tag)      
 Textarea      
