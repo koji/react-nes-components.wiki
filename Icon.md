@@ -33,3 +33,6 @@ import { NesSNSIcon } from 'nes-components';
 <NesSNSIcon iconType={'github'} iconSize={'medium'} />
 <NesSNSIcon iconType={'youtube'} iconSize={'medium'} />
 ```  
+
+![NesSNSIcon_Github](https://github.com/koji/nes-components/blob/develop/screenshot_for_wiki/NesSNSIcon_github.png)
+![NesSNSIcon_Youtube](https://github.com/koji/nes-components/blob/develop/screenshot_for_wiki/NesSNSIcon_youtube.png)
