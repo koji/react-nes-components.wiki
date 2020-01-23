@@ -8,7 +8,11 @@ https://nes-components.netlify.com
 
 ### Wiki page for each component
 [Avatar](https://github.com/koji/nes-components/wiki/Avatar)  
-Button   
 Badge  
-[Icon](https://github.com/koji/nes-components/wiki/Icon)         
+Balloon      
+Button   
+Cursor     
+[Icon](https://github.com/koji/nes-components/wiki/Icon)    
+Table           
 [Tag](https://github.com/koji/nes-components/wiki/Tag)      
+Textarea      
