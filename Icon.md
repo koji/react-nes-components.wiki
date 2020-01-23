@@ -7,9 +7,9 @@ This component has 2 properties, iconType and iconSize.
 `iconSize`	"large" | "medium" | "small"    
 ```js
 import { NesIcon } from 'nes-components';
-
 <NesIcon iconType={"trophy"} iconSize={"medium"} />
 ```
+![NesIcon_trophy](https://github.com/koji/nes-components/blob/develop/screenshot_for_wiki/NesIcon_trophy.png)
 
 ## NesArt
 This component has 2 properties, iconType and isAnimated. `isAnimated` is for `nes-octocat`.   
