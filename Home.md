@@ -13,7 +13,7 @@ Badge
 Button   
 Cursor     
 [Icon](https://github.com/koji/nes-components/wiki/Icon)    
-LinkButton  
+[LinkButton](https://github.com/koji/nes-components/wiki/LinkButton)  
 List    
 Progress         
 Table           
