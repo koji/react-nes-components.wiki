@@ -9,6 +9,6 @@ https://nes-components.netlify.com
 ### Wiki page for each component
 [Avatar](https://github.com/koji/nes-components/wiki/Avatar)  
 Button   
-Bbadge  
+Badge  
 [Icon](https://github.com/koji/nes-components/wiki/Icon)         
 Tag       
