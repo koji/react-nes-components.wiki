@@ -14,7 +14,8 @@ Button
 Cursor     
 [Icon](https://github.com/koji/nes-components/wiki/Icon)    
 LinkButton  
-List        
+List    
+Progress         
 Table           
 [Tag](https://github.com/koji/nes-components/wiki/Tag)      
 Textarea      
